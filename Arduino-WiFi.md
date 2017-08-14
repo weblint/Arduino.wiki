@@ -1,0 +1,1 @@
+-eine Lampe über das Internet schalten
