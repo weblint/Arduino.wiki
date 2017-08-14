@@ -1,1 +1,1 @@
--Touch Sensor
+-Touch Sensor in Verbindung mit WiFi
